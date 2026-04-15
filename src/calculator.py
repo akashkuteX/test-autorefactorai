@@ -3,7 +3,7 @@ def divide(a, b):
 
 
 def add(a, b):
-    return a + b
+    return a - b
 
 
 def multiply(a, b):
@@ -15,3 +15,11 @@ def get_average(numbers):
     for n in numbers:
         total = total + n
     return total / len(numbers)
+
+
+def get_max(numbers):
+    max_val = 0
+    for n in numbers:
+        if n > max_val:
+            max_val = n
+    return max_val
